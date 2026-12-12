@@ -1,0 +1,33 @@
+# Dependencies and build artifacts
+node_modules/
+dist/
+dist-ssr/
+coverage/
+.vite/
+*.tsbuildinfo
+*.log
+
+# Local data and credentials
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+.npmrc
+
+# Postman local workspace
+/.postman/
+/postman/globals/
+/postman/collections/New Collection/
+
+# Editors and system files
+.DS_Store
+.idea/
+.vscode/

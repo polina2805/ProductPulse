@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="366" viewBox="0 0 1040 366" role="img" aria-labelledby="title description">
+  <title id="title">Воронка StudyFlow за 7 дней</title>
+  <desc id="description">Из 100 посетителей зарегистрировались 64, использовали функцию 24, купили 12. Больше всего пользователей потеряно между регистрацией и первым действием.</desc>
+  <rect width="1040" height="366" rx="22" fill="#17182a"/>
+  <g font-family="Inter, -apple-system, 'Segoe UI', sans-serif">
+    <text x="40" y="46" font-size="17" font-weight="600" letter-spacing="2" fill="#beb6ff">STUDYFLOW  /  ДЕМО</text>
+    <text x="1000" y="46" text-anchor="end" font-size="18" fill="#d0cee3">Последние 7 дней</text>
+    <path d="M40 68H1000" stroke="#393a4c"/>
+    <g font-size="21" fill="white">
+      <text x="40" y="119">Посещение</text>
+      <text x="40" y="177">Регистрация</text>
+      <text x="40" y="235">Первое действие</text>
+      <text x="40" y="293">Покупка</text>
+    </g>
+    <g fill="#303145">
+      <rect x="260" y="97" width="450" height="29" rx="7"/>
+      <rect x="260" y="155" width="450" height="29" rx="7"/>
+      <rect x="260" y="213" width="450" height="29" rx="7"/>
+      <rect x="260" y="271" width="450" height="29" rx="7"/>
+    </g>
+    <g fill="#9988ff">
+      <rect x="260" y="97" width="450" height="29" rx="7"/>
+      <rect x="260" y="155" width="288" height="29" rx="7"/>
+      <rect x="260" y="213" width="108" height="29" rx="7" fill="#61d6c6"/>
+      <rect x="260" y="271" width="54" height="29" rx="7"/>
+    </g>
+    <g text-anchor="end" font-weight="600" font-size="24" fill="white">
+      <text x="790" y="120">100</text>
+      <text x="790" y="178">64</text>
+      <text x="790" y="236" fill="#77e4d3">24</text>
+      <text x="790" y="294">12</text>
+    </g>
+    <g text-anchor="end" font-size="19" fill="#d0cee3">
+      <text x="1000" y="118">Старт</text>
+      <text x="1000" y="176">−36 человек</text>
+      <text x="1000" y="234" fill="#77e4d3" font-weight="600">−40 человек</text>
+      <text x="1000" y="292">−12 человек</text>
+    </g>
+    <text x="40" y="340" font-size="16" fill="#b9bbd4">Уникальные пользователи на каждом этапе · Синтетические данные</text>
+  </g>
+</svg>
